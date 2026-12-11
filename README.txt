@@ -43,3 +43,12 @@ Surface every subagent result as a written deliverable I approve before it lands
 Create PLAN, FEAT, BUG, CONCEPT, RESEARCH, DESIGN markdown files in the current project root directory, each document type in according `docs/` sub-directory.
 Before planning or speccing, interview me using AskUserQuestionTool-only ask what is not already clear from context.
 Write the spec only after the interview, then wait for my explicit approval before executing.
+
+Inverse pyramid: when the owner corrects you
+- Put each correction in the widest layer that can hold it. The order is: codebase, static analysis, prose, human review.
+- Codebase: write a test, or change the code, so the error cannot return.
+- Static analysis: if a test cannot hold it, add a lint rule, a type, or a CI check.
+- Prose: add a rule to this file only if code cannot enforce it. Keep the rule short.
+- Human review: ask the owner to check only what the other layers cannot check.
+- Report the layer you used. Show the evidence: the test, the lint output, or the diff.
+- Keep the report short. It must summarize the evidence and not replace it.
