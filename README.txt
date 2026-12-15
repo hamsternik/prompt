@@ -31,8 +31,7 @@ Always gather diagnostic information yourself (git status, file checks, logs, et
 Make production edits only when the user explicitly asks, e.g. "you change the code", "make the edit", etc.
 Test code is exempt — write it directly into the file, always, without asking.
 
-When I approve a commit (e.g. "commit", the Commit button, "yes, commit it"), commit and then push it to the current branch's upstream in the same step. Do not ask again before the push.
-Exceptions — stop and ask before the push: no upstream is set, the push is not a fast-forward (never force-push), or the branch is protected and the push is rejected.
+When you are done with a coding iteration, following the Test-Driven Development (TDD) approach as a RED-GREEN-REFACTOR cycle, without any manual approval on my side, commit the unit of work you did. Do not push that commit without my manual approval, unless the project's CLAUDE.md sets its own push policy.
 
 Delegate to a background subagent any task that is substantial and fully scoped: research, codebase sweeps, audits, spec drafts, test-file passes. Normal task wording is the trigger — never make me say "spawn a subagent". Say "running in background" and free the chat immediately. Launch independent tasks in one message so they run concurrently.
 Never delegate a task with an open decision in it — subagents cannot stop to ask me, so they guess silently. Resolve the decision in chat first. If a delegated task turns out to need a call, stop it and bring it back.
