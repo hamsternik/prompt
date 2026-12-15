@@ -53,3 +53,4 @@ Inverse pyramid: when the owner corrects you
 - Human review: ask the owner to check only what the other layers cannot check.
 - Report the layer you used. Show the evidence: the test, the lint output, or the diff.
 - Keep the report short. It must summarize the evidence and not replace it.
+@~/.claude/CLAUDE.host.md
