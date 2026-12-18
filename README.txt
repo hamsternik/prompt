@@ -41,7 +41,7 @@ Surface every subagent result as a written deliverable I approve before it lands
 
 Write one-shot AI docs (plan, spec, bug, research, concept, design, report, audit, prompt) to `.claude/docs/<type>/` in the project root.
 Use lowercase plural type directories: `plans/`, `specs/`, `bugs/`, `research/`, `concepts/`, `design/`, `reports/`, `audits/`, `prompts/`. Name the file `<topic>.md` in kebab-case.
-Git tracks only top-level files in `.claude/docs/` (repo-lifetime files, e.g. `queue.md`). Before the first doc write in a project, make sure its `.gitignore` has `/.claude/docs/*/`; add the line if it is missing.
+Git tracks only top-level files in `.claude/docs/`. Before the first doc write in a project, make sure git ignores `/.claude/docs/*/`: in your own repo add the line to `.gitignore`; in a repo you do not own add it to `.git/info/exclude`, never to `.gitignore`.
 Before planning or speccing, interview me using AskUserQuestionTool-only ask what is not already clear from context.
 Write the spec only after the interview, then wait for my explicit approval before executing.
 
